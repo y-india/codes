@@ -40,8 +40,7 @@ jobs:
             const page = await browser.newPage();
 
             const urls = [
-              'https://yuvirana.streamlit.app',
-              'https://validationloop.streamlit.app'
+              'https://yuvirana.streamlit.app'
             ];
 
             for (const url of urls) {
